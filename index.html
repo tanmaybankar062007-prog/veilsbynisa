@@ -95,19 +95,19 @@ const CONFIG={
  size:"Approx. 180 × 70 cm. Edit this line.",care:"Gentle hand wash or delicate cycle. Cool iron. Do not bleach.",
  colors:{"Blush Rose":"#d8a7a7","Cool Mist":"#c9cdd0","Soft Ivory":"#efe3cf","Muted Sage":"#aebda6"},
  slides:[
-  {bg:"#d8a7a7",img:"images/1.jpg",h:"Modest. Graceful. Yours.",p:"Hijabs designed for everyday elegance, in four soft shades.",cta:"Shop now"},
-  {bg:"#aebda6",img:"images/2.jpg",h:"Premium Chiffon Hijabs",p:"Featherlight, flowing and easy to style. Starting at ₹299.",cta:"See chiffon"},
-  {bg:"#c9cdd0",img:"images/3.jpg",h:"Made for your every day",p:"Premium fabrics, gentle colours, pan-India delivery and cash on delivery.",cta:"Explore"}],
+  {bg:"#d8a7a7",img:"1.jpg",h:"Modest. Graceful. Yours.",p:"Hijabs designed for everyday elegance, in four soft shades.",cta:"Shop now"},
+  {bg:"#aebda6",img:"i2.jpg",h:"Premium Chiffon Hijabs",p:"Featherlight, flowing and easy to style. Starting at ₹299.",cta:"See chiffon"},
+  {bg:"#c9cdd0",img:"3.jpg",h:"Made for your every day",p:"Premium fabrics, gentle colours, pan-India delivery and cash on delivery.",cta:"Explore"}],
  /* images: put files in the images folder. 1-3 = hero slides, 1-8 = products */
  products:[
-  {id:1,name:"Premium Chiffon Hijab",price:349,mrp:499,img:"images/1.jpg",best:1,tag:"Bestseller",colors:["Blush Rose","Cool Mist","Soft Ivory","Muted Sage"],desc:"Our signature chiffon hijab. Light, breathable and beautifully fluid."},
-  {id:2,name:"Crinkle Chiffon Hijab",price:329,mrp:449,img:"images/2.jpg",colors:["Blush Rose","Muted Sage","Soft Ivory"],desc:"A soft crinkle texture that holds pleats and needs no ironing."},
-  {id:3,name:"Georgette Hijab",price:399,mrp:549,img:"images/3.jpg",best:1,colors:["Cool Mist","Blush Rose","Soft Ivory"],desc:"Opaque, matte and graceful. Stays in place all day."},
-  {id:4,name:"Satin Silk Hijab",price:449,mrp:649,img:"images/4.jpg",party:1,tag:"New",colors:["Soft Ivory","Blush Rose","Cool Mist"],desc:"A subtle sheen for evenings, Eid and celebrations."},
-  {id:5,name:"Everyday Jersey Hijab",price:299,mrp:399,img:"images/5.jpg",best:1,soldOut:1,colors:["Cool Mist","Muted Sage"],desc:"Stretchy, comfortable and easy for daily wear."},
-  {id:6,name:"Printed Chiffon Hijab",price:379,mrp:499,img:"images/6.jpg",colors:["Blush Rose","Muted Sage"],desc:"Delicate prints on pure soft chiffon."},
-  {id:7,name:"Party Wear Embellished Hijab",price:599,mrp:799,img:"images/7.jpg",party:1,soldOut:1,colors:["Soft Ivory","Blush Rose"],desc:"Hand-finished detailing for weddings and special days."},
-  {id:8,name:"Gift Set: Hijab + Pin + Inner Cap",price:799,mrp:999,img:"images/8.jpg",party:1,best:1,tag:"Gift",colors:["Blush Rose","Muted Sage","Cool Mist"],desc:"A ready-to-gift box with everything she needs."}],
+  {id:1,name:"Premium Chiffon Hijab",price:349,mrp:499,img:"1.jpg",best:1,tag:"Bestseller",colors:["Blush Rose","Cool Mist","Soft Ivory","Muted Sage"],desc:"Our signature chiffon hijab. Light, breathable and beautifully fluid."},
+  {id:2,name:"Crinkle Chiffon Hijab",price:329,mrp:449,img:"2.jpg",colors:["Blush Rose","Muted Sage","Soft Ivory"],desc:"A soft crinkle texture that holds pleats and needs no ironing."},
+  {id:3,name:"Georgette Hijab",price:399,mrp:549,img:"3.jpg",best:1,colors:["Cool Mist","Blush Rose","Soft Ivory"],desc:"Opaque, matte and graceful. Stays in place all day."},
+  {id:4,name:"Satin Silk Hijab",price:449,mrp:649,img:"4.jpg",party:1,tag:"New",colors:["Soft Ivory","Blush Rose","Cool Mist"],desc:"A subtle sheen for evenings, Eid and celebrations."},
+  {id:5,name:"Everyday Jersey Hijab",price:299,mrp:399,img:"5.jpg",best:1,soldOut:1,colors:["Cool Mist","Muted Sage"],desc:"Stretchy, comfortable and easy for daily wear."},
+  {id:6,name:"Printed Chiffon Hijab",price:379,mrp:499,img:"6.jpg",colors:["Blush Rose","Muted Sage"],desc:"Delicate prints on pure soft chiffon."},
+  {id:7,name:"Party Wear Embellished Hijab",price:599,mrp:799,img:"7.jpg",party:1,soldOut:1,colors:["Soft Ivory","Blush Rose"],desc:"Hand-finished detailing for weddings and special days."},
+  {id:8,name:"Gift Set: Hijab + Pin + Inner Cap",price:799,mrp:999,img:"8.jpg",party:1,best:1,tag:"Gift",colors:["Blush Rose","Muted Sage","Cool Mist"],desc:"A ready-to-gift box with everything she needs."}],
  reviews:[] /* add later: {n:"Name",t:"Review text"} */
 };
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=n=>"₹"+n.toLocaleString("en-IN"),P=id=>CONFIG.products.find(p=>p.id===id);
